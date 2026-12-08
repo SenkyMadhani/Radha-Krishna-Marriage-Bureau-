@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /backend/
+# Run configure-domain.py with your actual HTTPS domain to add the sitemap URL.
